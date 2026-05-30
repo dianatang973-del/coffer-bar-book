@@ -1,0 +1,12 @@
+/workspace/A2A/outputs/.runs/recvim37SD80fT/site/backend/src/main/java/com/coffee/reservation/entity/Reservation.java
+/workspace/A2A/outputs/.runs/recvim37SD80fT/site/backend/src/main/java/com/coffee/reservation/dto/ReservationRequest.java
+/workspace/A2A/outputs/.runs/recvim37SD80fT/site/backend/src/main/java/com/coffee/reservation/controller/SeatController.java
+/workspace/A2A/outputs/.runs/recvim37SD80fT/site/backend/src/main/java/com/coffee/reservation/service/SeatService.java
+/workspace/A2A/outputs/.runs/recvim37SD80fT/site/backend/src/main/java/com/coffee/reservation/entity/Seat.java
+/workspace/A2A/outputs/.runs/recvim37SD80fT/site/backend/src/main/java/com/coffee/reservation/service/ReservationService.java
+/workspace/A2A/outputs/.runs/recvim37SD80fT/site/backend/src/main/java/com/coffee/reservation/controller/GlobalExceptionHandler.java
+/workspace/A2A/outputs/.runs/recvim37SD80fT/site/backend/src/main/java/com/coffee/reservation/controller/ReservationController.java
+/workspace/A2A/outputs/.runs/recvim37SD80fT/site/backend/src/main/java/com/coffee/reservation/dto/RatingRequest.java
+/workspace/A2A/outputs/.runs/recvim37SD80fT/site/backend/src/main/java/com/coffee/reservation/config/CorsConfig.java
+/workspace/A2A/outputs/.runs/recvim37SD80fT/site/backend/src/main/java/com/coffee/reservation/dto/ApiResponse.java
+/workspace/A2A/outputs/.runs/recvim37SD80fT/site/backend/src/main/java/com/coffee/reservation/ReservationApplication.java

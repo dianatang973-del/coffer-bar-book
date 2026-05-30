@@ -1,0 +1,21 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-05-11T17:41:26.710+08:00  INFO 75728 --- [coffee-reservation] [           main] c.c.reservation.ReservationApplication   : Starting ReservationApplication v1.0.0 using Java 21.0.1 with PID 75728 (D:\downloads\workfile\task-1519\site\backend\target\reservation-1.0.0.jar started by tangz in D:\downloads\workfile\task-1519\site\backend\target)
+2026-05-11T17:41:26.711+08:00  INFO 75728 --- [coffee-reservation] [           main] c.c.reservation.ReservationApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-05-11T17:41:28.368+08:00  INFO 75728 --- [coffee-reservation] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-11T17:41:28.391+08:00  INFO 75728 --- [coffee-reservation] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-11T17:41:28.391+08:00  INFO 75728 --- [coffee-reservation] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-05-11T17:41:28.444+08:00  INFO 75728 --- [coffee-reservation] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-11T17:41:28.444+08:00  INFO 75728 --- [coffee-reservation] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1669 ms
+2026-05-11T17:41:28.925+08:00  INFO 75728 --- [coffee-reservation] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-05-11T17:41:29.003+08:00  INFO 75728 --- [coffee-reservation] [           main] c.c.reservation.ReservationApplication   : Started ReservationApplication in 2.712 seconds (process running for 3.416)
+2026-05-11T17:41:40.328+08:00  INFO 75728 --- [coffee-reservation] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-11T17:41:40.328+08:00  INFO 75728 --- [coffee-reservation] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-11T17:41:40.328+08:00  INFO 75728 --- [coffee-reservation] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
